@@ -1,0 +1,28 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+pydantic==2.6.0
+pydantic-settings==2.1.0
+python-multipart==0.0.9
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# NLP
+sentence-transformers==2.3.1
+scikit-learn==1.4.0
+numpy==1.26.4
+pandas==2.2.0
+
+# Vision / YOLO
+torch==2.2.0
+torchvision==0.17.0
+ultralytics==8.4.14
+opencv-python==4.8.1.78
+Pillow==10.2.0
+
+# Audio
+SpeechRecognition==3.10.1
+
+# PDF
+fpdf2==2.7.7
